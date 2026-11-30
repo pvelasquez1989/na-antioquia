@@ -264,10 +264,10 @@ export const NA_ZONES: Zone[] = [
         schedules: [
           { days: 'Lunes a Domingo:', hours: '7:00 A.M.' },
           { days: 'Lunes, Martes,Miércoles, Jueves, Viernes, Domingo:', hours: '7:15 P.M.' },
-          { days: 'Sábado:', hours: '7:00 A.M, 5:00 P.M. y 7:00 P.M.' },
+          { days: 'Sábado:', hours: '7:00 A.M, 5:00 P.M. y 7:15 P.M.' },
           { days: 'Martes (Reunión de Pasos - Trasnochadores):', hours: '8:30 P.M. a 10:00 P.M.' },
           { days: 'Jueves (Reunión de Pasos - Trasnochadores):', hours: '8:30 P.M. a 10:00 P.M.' },
-          { days: 'Domingo (Reunión de Pasos):', hours: '7:15 P.M.' }
+          { days: 'Domingo (Reunión de Pasos y Estudio de Texto Básico):', hours: '7:15 P.M.' }
         ]
       },
       {
