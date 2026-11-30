@@ -144,10 +144,10 @@ export const NA_ZONES: Zone[] = [
       },
       {
         name: 'Nunca Más Solos',
-        mapLink: 'https://www.google.com/maps/search/?api=1&query=Carrera+78A+%2395-55+Medellin',
-        address: 'Cra 78A #95-55 J.A.C. San Martín de Porres',
+        mapLink: 'https://www.google.com/maps/place/Cra.+76+%23+92-42,+Kennedy,+Medell%C3%ADn,+Doce+de+Octubre,+Medell%C3%ADn,+Antioquia/@6.2896193,-75.5840439,17z/data=!3m1!4b1!4m6!3m5!1s0x8e44292cb7cf97ff:0xde2884e6430b8f04!8m2!3d6.289614!4d-75.581469!16s%2Fg%2F11x2m2vfkv?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D',
+        address: 'Cra 76 #92-42, al frente de la cancha Susanita Díaz, Robledo Kennedy.',
         schedules: [
-          { days: 'Martes y Miércoles:', hours: '7:30 P.M.' }
+          { days: 'Martes:', hours: '7:15 P.M.' }
         ]
       },
       {
