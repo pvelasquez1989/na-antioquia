@@ -24,8 +24,8 @@ export class Carousel implements OnInit, OnDestroy {
   constructor(private cdr: ChangeDetectorRef) {}
 
   images: CarouselImage[] = [
-    { src: 'Eventos/OlasDomingos.jpeg', startDate: '2026-12-07', endDate: '2027-12-31' },
-    { src: 'Eventos/AniversarioSendas.jpeg', startDate: '2026-12-07', endDate: '2026-12-13' },
+    { src: 'Eventos/OlasDomingos.jpeg', startDate: '2026-12-06', endDate: '2027-12-31' },
+    { src: 'Eventos/AniversarioSendas.jpeg', startDate: '2026-12-06', endDate: '2026-12-13' },
     { src: 'Eventos/TallerDePasosElCamino.jpeg', startDate: '2026-11-30', endDate: '2026-12-01', link: 'https://meet.google.com/bzt-jmky-udh' },
     { src: 'Eventos/BuenaVoluntad.jpeg', startDate: '2026-11-30', endDate: '2026-12-06' },
     { src: 'Eventos/SeptimaEdicion.jpeg', startDate: '2026-11-12', endDate: '2026-12-08' },
