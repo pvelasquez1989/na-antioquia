@@ -385,7 +385,7 @@ export const NA_ZONES: Zone[] = [
       },
       {
         name: 'Somos un Milagro',
-        mapLink: 'https://www.google.com/maps/search/?api=1&query=Carrera+48+%2366-00+Itagui',
+        mapLink: 'https://www.google.com/maps/@6.1799233,-75.5987284,1542a,75y,40.26h,90t/data=!3m10!1e1!3m8!1sVOJSbHshQz_PrK6fvYTR2w!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D0%26panoid%3DVOJSbHshQz_PrK6fvYTR2w%26yaw%3D40.256096!7i16384!8i8192!9m2!1b1!2i40?entry=ttu&g_ep=EgoyMDI2MTIwNi4wIKXMDSoASAFQAw%3D%3D',
         address: 'Cra 48 #66-00 Simón Bolívar Itagüí',
         schedules: [
           { days: 'Martes, Viernes:', hours: '8:30 P.M.' }
